@@ -1,0 +1,33 @@
+*{
+      font-family: "Roboto Condensed", sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(218, 224, 231);
+    height: 60px;
+    position: fixed;
+    width: 100vw;
+}
+
+#logo{
+    width: 230px;
+}
+
+#modulos{
+    font-size: 25px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 10px;
+}
+
+#modulos:hover{
+    background-color: rgb(212, 217, 223);
+    border-radius: 3px;
+    color: #0198f0;
+}
